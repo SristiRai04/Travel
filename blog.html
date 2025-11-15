@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header>
+        <div class="title"><h2>NAMMA KUDLA</h2></div>
+        <div class="nav">
+            <a href="index.html">Home</a>
+            <a href="blog.html">Blog</a>
+            <a href="destinations.html">Destination</a>
+            <a href="guide.html">Guide</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </header>
+    <div class="blog">
+        <h1>Travel Stories & Guides</h1>
+        <p>Explore Kudla through the eyes of locals and travelers. Discover hidden gems, cultural insights, and practical tips for your journey.</p>
+    </div>
+    <div class="blog-container1">
+        <div class="blogs">
+            <img src="beach.jpeg">
+            <h3>Hidden Beaches of Kudla: A Local's Guide</h3>
+            <div class="info">
+                <i class="fa-solid fa-user"></i>
+                <h5 id="p1">Priya Rao</h5>
+                <i class="fa-solid fa-calendar"></i>
+                <h5>March 12,2023</h5>
+            </div>
+            <button>Read More</button>
+        </div>
+        <div class="blogs">
+            <img src="temple.jpeg">
+            <h3>Temple Architecture: Ancient Marvels of Kudla</h3>
+            <div class="info">
+                <i class="fa-solid fa-user"></i>
+                <h5 id="p1">Manas shetty</h5>
+                <i class="fa-solid fa-calendar"></i>
+                <h5>March 12,2023</h5>
+            </div>
+            <button>Read More</button>
+        </div>
+        <div class="blogs">
+            <img src="food.jpeg">
+            <h3>Mangalorean Cuisine: A Foodie's Paradise</h3>
+            <div class="info">
+                <i class="fa-solid fa-user"></i>
+                <h5 id="p1">Sheetal</h5>
+                <i class="fa-solid fa-calendar"></i>
+                <h5>May 2,2024</h5>
+            </div>
+            <button>Read More</button>
+        </div>
+    </div>
+    <div class="blog-container1">
+        <div class="blogs">
+            <img src="fish.jpeg">
+            <h3>Coastal Cuisine: Beyond the Fish Curry</h3>
+            <div class="info">
+                <i class="fa-solid fa-user"></i>
+                <h5 id="p1">Anusha Rai</h5>
+                <i class="fa-solid fa-calendar"></i>
+                <h5>Jan 12,2023</h5>
+            </div>
+            <button>Read More</button>
+        </div>
+        <div class="blogs">
+            <img src="treking.jpeg">
+            <h3>Trekking the Western Ghats: Monsoon Magic</h3>
+            <div class="info">
+                <i class="fa-solid fa-user"></i>
+                <h5 id="p1">Pawan shetty</h5>
+                <i class="fa-solid fa-calendar"></i>
+                <h5>March 10,2024</h5>
+            </div>
+            <button>Read More</button>
+        </div>
+        <div class="blogs">
+            <img src="festival.jpeg">
+            <h3>Festivals of Kudla: A Cultural Calendar</h3>
+            <div class="info">
+                <i class="fa-solid fa-user"></i>
+                <h5 id="p1">Savitha kotian</h5>
+                <i class="fa-solid fa-calendar"></i>
+                <h5>Nov 12,2023</h5>
+            </div>
+            <button>Read More</button>
+        </div>
+    </div>
+    <footer>
+       <div class="foot">
+        <div class="foot1">
+            <h2>Namma Kudla</h2>
+            <p>Discover Kudla's beauty,culture,and heritage.</p>
+        </div>
+        <ul>
+            <li><h3>Quick Links</h3></li>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="blog.html">Blogs</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="guide.html">Guides</a></li>
+        </ul>
+        <ul>
+            <li><h3>Information</h3></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+        <ul>
+            <li><h3>Follow Us</h3></li>
+            <div class="icons">
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-solid fa-envelope"></i>
+            </div>
+        </ul>
+       </div>
+       <div class="foot2">© 2025 Namma Kudla. All rights reserved.</div>
+    </footer>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const cards = document.querySelectorAll(".blogs");
+            cards.forEach(card => {
+                card.addEventListener("mouseenter", () => {
+                    card.style.transition = "0.3s";
+                    card.style.boxShadow = "0px 4px 20px rgba(0,0,0,0.25)";
+                    card.style.transform = "translateY(-5px)";
+                });
+                card.addEventListener("mouseleave", () => {
+                    card.style.boxShadow = "none";
+                    card.style.transform = "translateY(0)";
+                });
+            });
+        });
+    </script>
+
+</body>
+</html

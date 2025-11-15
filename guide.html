@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header>
+        <div class="title"><h2>NAMMA KUDLA</h2></div>
+        <div class="nav">
+            <a href="index.html">Home</a>
+            <a href="blog.html">Blog</a>
+            <a href="destinations.html">Destination</a>
+            <a href="guide.html">Guide</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </header>
+    <div class="guides">
+        <h1>Meet Our Local Guides</h1>
+        <p>Connect with experienced local guides who bring Kudla's stories, traditions, and hidden treasures to life. Each guide offers unique expertise and authentic insights.</p>
+    </div>
+    <div class="guide-container">
+        <div class="info">
+            <h3>Priya Rao</h3>
+            <h4>Beach & Coastal Tours</h4>
+            <p id="p2">Tours Completed:150+</p>
+            <p id="p3">Languages: English, Kannada, Tulu, Hindi</p>
+            <button id="call">Contact</button>
+        </div>
+        <div class="info">
+            <h3>Arun Kumar</h3>
+            <h4>Heritage & Temple Tours</h4>
+            <p id="p2">Tours Completed:180+</p>
+            <p id="p3">Languages: Konkani, Kannada, Tulu, Hindi</p>
+            <button id="call">Contact</button>
+        </div>
+        <div class="info">
+            <h3>Kavya Shetty</h3>
+            <h4>Food & Culinary Tours</h4>
+            <p id="p2">Tours Completed:250+</p>
+            <p id="p3">Languages: English, Kannada,Hindi,Urdu</p>
+            <button id="call">Contact</button>
+        </div>
+    </div>    
+    <div class="guide-container">
+        <div class="info">
+            <h3>Rajesh Bhat</h3>
+            <h4>Adventure & Trekking</h4>
+            <p id="p2">Tours Completed:200+</p>
+            <p id="p3">Languages: English, Kannada, Tulu, Hindi</p>
+            <button id="call">Contact</button>
+        </div>
+        <div class="info">
+            <h3>Meera Nayak</h3>
+            <h4>Cultural & Festival Tours</h4>
+            <p id="p2">Tours Completed:150+</p>
+            <p id="p3">Languages: English, Kannada, Tulu, Malyalam</p>
+            <button id="call">Contact</button>
+        </div>
+        <div class="info">
+            <h3>Suresh Pai</h3>
+            <h4>Photography Tours</h4>
+            <p id="p2">Tours Completed:120+</p>
+            <p id="p3">Languages:Kannada, Tulu, Hindi,Tamil</p>
+            <button id="call">Contact</button>
+        </div>
+    </div> 
+        <footer>
+            <div class="foot">
+                <div class="foot1">
+                    <h2>Namma Kudla</h2>
+                    <p>Discover Kudla's beauty,culture,and heritage.</p>
+                </div>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="blog.html">Blogs</a></li>
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="guide.html">Guides</a></li>
+                </ul>
+                <ul>
+                    <li><h3>Information</h3></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+                <ul>
+                    <li><h3>Follow Us</h3></li>
+                    <div class="icons">
+                        <i class="fa-brands fa-facebook"></i>
+                        <i class="fa-brands fa-instagram"></i>
+                        <i class="fa-brands fa-twitter"></i>
+                        <i class="fa-solid fa-envelope"></i>
+                    </div>
+                </ul>
+            </div>
+            <div class="foot2">© 2025 Namma Kudla. All rights reserved.</div>
+        </footer>
+        <script>
+            document.addEventListener("DOMContentLoaded", function () {
+                const cards = document.querySelectorAll(".guide-container .info");
+                const buttons = document.querySelectorAll(".guide-container button");
+
+                cards.forEach(card => {
+                    card.addEventListener("mouseenter", () => {
+                        card.style.transition = "0.3s";
+                        card.style.boxShadow = "0px 4px 20px rgba(0,0,0,0.25)";
+                        card.style.transform = "translateY(-5px)";
+                    });
+                    card.addEventListener("mouseleave", () => {
+                        card.style.boxShadow = "none";
+                        card.style.transform = "translateY(0)";
+                    });
+                });
+
+                buttons.forEach(btn => {
+                    btn.addEventListener("mouseenter", () => {
+                        btn.style.transition = "0.3s";
+                        btn.style.boxShadow = "0px 4px 20px rgba(0,0,0,0.25)";
+                        btn.style.transform = "translateY(-3px)";
+                    });
+                    btn.addEventListener("mouseleave", () => {
+                        btn.style.boxShadow = "none";
+                        btn.style.transform = "translateY(0)";
+                    });
+                });
+            });
+        </script>
+
+</body>
+</html>
